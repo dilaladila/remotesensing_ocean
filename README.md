@@ -1,0 +1,2 @@
+# remotesensing_ocean
+本项目适用于山东近岸海域水质参数反演，适用于多时相Landsat 8/9影像与山东省生态环境厅同步实测无机氮、磷酸盐数据，构建基于XGBoost、LightGBM、CatBoost三模型Stacking集成与Optuna贝叶斯调参的水质遥感反演方法搭建反演模型。
